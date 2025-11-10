@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "message": "OK",
+  "data": {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "name": "Sample School 1",
+    "type": "KINDERGARTEN",
+    "city": "Tashkent",
+    "district": "District 1",
+    "address": "Some street 1",
+    "locationLat": 41.31,
+    "locationLng": 69.21,
+    "shortDescription": "Short desc 1",
+    "longDescription": "Long description for school 1",
+    "languages": ["EN","RU","UZ"],
+    "curriculum": ["STEAM","MONTESSORI"],
+    "contactEmail": "school1@example.com",
+    "contactPhone": "+9989000001",
+    "verified": false,
+    "searchScore": 0.0,
+    "createdAt": "2025-01-01T00:00:00Z",
+    "updatedAt": "2025-01-01T00:00:00Z"
+  }
+}
+
+

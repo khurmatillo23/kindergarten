@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "message": "OK",
+  "data": {
+    "items": [
+      {
+        "id": "11111111-1111-1111-1111-111111111111",
+        "name": "Sample School 1",
+        "type": "KINDERGARTEN",
+        "city": "Tashkent",
+        "district": "District 1",
+        "verified": false,
+        "searchScore": 0.8
+      }
+    ],
+    "page": 0,
+    "size": 10,
+    "total": 10
+  }
+}
+
+

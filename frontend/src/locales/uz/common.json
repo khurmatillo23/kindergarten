@@ -1,0 +1,67 @@
+{
+  "appName": "Smart Education",
+  "nav": {
+    "schools": "Maktablar",
+    "apply": "Ariza berish",
+    "myApplications": "Arizalarim",
+    "myChildren": "Bolalarim",
+    "crm": "CRM",
+    "billing": "To'lovlar",
+    "admin": "Admin"
+  },
+  "footer": "© {{year}} Smart Education",
+  "home": {
+    "headline": "Farzandingiz uchun eng yaxshi maktablarni toping",
+    "sub": "Shahar, o'quv dasturi va boshqalar bo'yicha qidiring.",
+    "searchPlaceholder": "Nomi yoki kalit so'z bo'yicha qidirish",
+    "search": "Qidirish",
+    "recommended": "Farzandingiz uchun tavsiyalar",
+    "getRecommendations": "Tavsiyalarni olish",
+    "loading": "Tavsiyalar yuklanmoqda...",
+    "failed": "Tavsiyalarni yuklab bo'lmadi",
+    "noResults": "Hech narsa topilmadi. Mezonga o'zgartirish kiriting.",
+    "viewDetails": "Batafsil ko'rish",
+    "verified": "✓ Tasdiqlangan",
+    "type": "Turi",
+    "location": "Manzil",
+    "matchScore": "Moslik balli"
+  },
+  "school": {
+    "sponsored": "Homiylik qilingan",
+    "announcements": "E'lonlar",
+    "noAnnouncements": "Hozircha e'lonlar yo'q.",
+    "reviews": "Sharhlar",
+    "noReviews": "Hozircha sharhlar yo'q.",
+    "verified": "Tasdiqlangan",
+    "contact": "Bog'lanish",
+    "uploadMedia": "Media yuklash (admin)",
+    "about": "Haqida",
+    "programs": "Dasturlar",
+    "team": "Jamoa",
+    "facilities": "Sharoitlar",
+    "applyNow": "Hozir ariza bering",
+    "applyCta": "Ariza berish"
+  },
+  "admin": {
+    "dashboard": "Admin paneli",
+    "login": "Admin kirishi",
+    "manageFeatured": "Tanlangan maktablarni boshqarish",
+    "featured": "Tanlangan (Homiylik)",
+    "notFeatured": "Tanlanmagan"
+  },
+  "payments": {
+    "pay": "To'lash",
+    "processing": "Qayta ishlanmoqda…"
+  },
+  "children": {
+    "generateSummary": "Xulosa yaratish",
+    "generating": "Yaratilmoqda..."
+  },
+  "lang": {
+    "english": "Inglizcha",
+    "uzbek": "O'zbekcha",
+    "russian": "Ruscha"
+  }
+}
+
+

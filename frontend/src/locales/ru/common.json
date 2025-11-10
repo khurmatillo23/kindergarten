@@ -1,0 +1,67 @@
+{
+  "appName": "Smart Education",
+  "nav": {
+    "schools": "Школы",
+    "apply": "Подать заявку",
+    "myApplications": "Мои заявки",
+    "myChildren": "Мои дети",
+    "crm": "CRM",
+    "billing": "Оплата",
+    "admin": "Админ"
+  },
+  "footer": "© {{year}} Smart Education",
+  "home": {
+    "headline": "Найдите лучшие школы для вашего ребенка",
+    "sub": "Ищите детсады и школы по городу, программе и др.",
+    "searchPlaceholder": "Поиск по названию или ключевому слову",
+    "search": "Поиск",
+    "recommended": "Рекомендуем для вашего ребенка",
+    "getRecommendations": "Получить рекомендации",
+    "loading": "Загрузка рекомендаций...",
+    "failed": "Не удалось загрузить рекомендации",
+    "noResults": "Ничего не найдено. Измените параметры.",
+    "viewDetails": "Подробнее",
+    "verified": "✓ Подтверждено",
+    "type": "Тип",
+    "location": "Местоположение",
+    "matchScore": "Оценка соответствия"
+  },
+  "school": {
+    "sponsored": "Реклама",
+    "announcements": "Объявления",
+    "noAnnouncements": "Пока нет объявлений.",
+    "reviews": "Отзывы",
+    "noReviews": "Пока нет отзывов.",
+    "verified": "Подтверждено",
+    "contact": "Контакты",
+    "uploadMedia": "Загрузка медиа (админ)",
+    "about": "О школе",
+    "programs": "Программы",
+    "team": "Команда",
+    "facilities": "Условия",
+    "applyNow": "Подать заявку",
+    "applyCta": "Подать"
+  },
+  "admin": {
+    "dashboard": "Админ панель",
+    "login": "Вход для админа",
+    "manageFeatured": "Управление избранными школами",
+    "featured": "Избранная (Реклама)",
+    "notFeatured": "Не избранная"
+  },
+  "payments": {
+    "pay": "Оплатить",
+    "processing": "Обработка…"
+  },
+  "children": {
+    "generateSummary": "Сформировать резюме",
+    "generating": "Формирование..."
+  },
+  "lang": {
+    "english": "Английский",
+    "uzbek": "Узбекский",
+    "russian": "Русский"
+  }
+}
+
+

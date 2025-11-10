@@ -1,0 +1,67 @@
+{
+  "appName": "Smart Education",
+  "nav": {
+    "schools": "Schools",
+    "apply": "Apply",
+    "myApplications": "My Applications",
+    "myChildren": "My Children",
+    "crm": "CRM",
+    "billing": "Billing",
+    "admin": "Admin"
+  },
+  "footer": "© {{year}} Smart Education",
+  "home": {
+    "headline": "Find the best schools for your child",
+    "sub": "Search kindergartens and schools by city, curriculum, and more.",
+    "searchPlaceholder": "Search by name or keyword",
+    "search": "Search",
+    "recommended": "Recommended for your child",
+    "getRecommendations": "Get Recommendations",
+    "loading": "Loading recommendations...",
+    "failed": "Failed to load recommendations",
+    "noResults": "No recommendations found. Try adjusting your criteria.",
+    "viewDetails": "View Details",
+    "verified": "✓ Verified",
+    "type": "Type",
+    "location": "Location",
+    "matchScore": "Match Score"
+  },
+  "school": {
+    "sponsored": "Sponsored",
+    "announcements": "Announcements",
+    "noAnnouncements": "No announcements yet.",
+    "reviews": "Reviews",
+    "noReviews": "No reviews yet.",
+    "verified": "Verified",
+    "contact": "Contact",
+    "uploadMedia": "Upload media (admin)",
+    "about": "About",
+    "programs": "Programs",
+    "team": "Team",
+    "facilities": "Facilities",
+    "applyNow": "Apply now",
+    "applyCta": "Apply"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "login": "Admin Login",
+    "manageFeatured": "Manage Featured Schools",
+    "featured": "Featured (Sponsored)",
+    "notFeatured": "Not Featured"
+  },
+  "payments": {
+    "pay": "Pay",
+    "processing": "Processing…"
+  },
+  "children": {
+    "generateSummary": "Generate Summary",
+    "generating": "Generating..."
+  },
+  "lang": {
+    "english": "English",
+    "uzbek": "Uzbek",
+    "russian": "Russian"
+  }
+}
+
+
